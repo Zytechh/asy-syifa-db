@@ -1,0 +1,18 @@
+{
+    "version": "1.0.1",
+    "last_updated": "2024-11-29",
+    "signatures": [
+        {
+            "id": "test-pattern-01",
+            "name": "Slot Gacor Keyword",
+            "pattern": "slot gacor",
+            "risk": "high"
+        },
+        {
+            "id": "test-pattern-02",
+            "name": "Zeus Olympus Spam",
+            "pattern": "zeus olympus",
+            "risk": "medium"
+        }
+    ]
+}
