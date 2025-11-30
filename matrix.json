@@ -1,18 +1,55 @@
 {
-    "version": "1.0.1",
-    "last_updated": "2024-11-29",
-    "signatures": [
-        {
-            "id": "test-pattern-01",
-            "name": "Slot Gacor Keyword",
-            "pattern": "slot gacor",
-            "risk": "high"
-        },
-        {
-            "id": "test-pattern-02",
-            "name": "Zeus Olympus Spam",
-            "pattern": "zeus olympus",
-            "risk": "medium"
-        }
+  "version": "7.0.0",
+  "last_updated": "2025-12-02",
+  "description": "Complete Indonesian Gambling & Malware Intelligence Database",
+  "signatures": {
+    "malware_patterns": [
+      { "id": "shell-indo", "name": "IndoXploit/Alpet Shell", "pattern": "(indoxploit|alpet_hacker|jawa_hacker|solevisible|xattacker)", "risk": "critical" },
+      { "id": "shell-wso", "name": "WSO/B374k Shell", "pattern": "(wso_login|wso_version|wso2\\.php|FilesMan|w3ll\\s*b374k|b374k|r57|c99)", "risk": "critical" },
+      { "id": "shell-mini", "name": "Mini Shell/One-Liner", "pattern": "(eval\\(gzinflate|eval\\(base64_decode|str_rot13\\(base64|edoced_46esab)", "risk": "critical" },
+      { "id": "mal-exec", "name": "Dangerous Exec Functions", "pattern": "(shell_exec|passthru|system|proc_open|popen|pcntl_exec)\\s*\\(", "risk": "high" },
+      { "id": "mal-symlink", "name": "Symlink Attack", "pattern": "symlink\\s*\\(", "risk": "high" },
+      { "id": "mal-obfus", "name": "Hex/Octal Obfuscation", "pattern": "(\\\\x65\\\\x76\\\\x61\\\\x6c|\\\\x62\\\\x61\\\\x73\\\\x65|\\\\145\\\\166\\\\141\\\\154)", "risk": "high" },
+      { "id": "mal-var", "name": "Malicious Variable Names", "pattern": "(\\$0OO00|\\$II11|\\$GLOBALS\\['[a-z0-9]+'\\])", "risk": "medium" },
+      { "id": "mal-hide", "name": "Hide Login/Admin", "pattern": "(function\\s+admins_hide|hacked\\s*by)", "risk": "high" },
+      { "id": "mal-auto", "name": "Auto Prepend File", "pattern": "auto_prepend_file", "risk": "critical" }
+    ],
+    "judi_patterns": [
+      { "id": "core-alay", "name": "Core Keywords (Leetspeak)", "pattern": "(s[l1][o0]t|j[uU]d[i1]|g[a4]c[o0]r|b[e3]t|c[a4]s[i1]n[o0]|s1tus)", "risk": "high" },
+      { "id": "core-win", "name": "Win/Jackpot Terms", "pattern": "(m[a4]xw[i1]n|j[a4]ckp[o0]t|jp\\s*paus|rungkad|anti\\s*rungkad|sensational|sc[a4]tt[e3]r|pecah|perkalian|x500|petir|bom|freespin|buy\\s*spin)", "risk": "high" },
+      { "id": "core-rtp", "name": "RTP & Info", "pattern": "(rtp\\s*live|rtp\\s*slot|pola\\s*gacor|bocoran\\s*slot|jam\\s*gacor|info\\s*gacor|info\\s*slot)", "risk": "high" },
+      
+      { "id": "prov-prag", "name": "Pragmatic Play Group", "pattern": "(pragmatic\\s*play|gates\\s*of\\s*olympus|starlight\\s*princess|sweet\\s*bonanza|aztec\\s*gems|wild\\s*west\\s*gold|fruit\\s*party|spaceman|power\\s*of\\s*thor|5\\s*lions|gates\\s*of\\s*gatotkaca|sugar\\s*rush|mochimon|rabbit\\s*garden)", "risk": "high" },
+      { "id": "prov-pg", "name": "PG Soft Group", "pattern": "(pg\\s*soft|pgsoft|mahjong\\s*ways|lucky\\s*neko|wild\\s*bandito|dreams\\s*of\\s*macau|caishen\\s*wins|ganesha\\s*fortune|treasures\\s*of\\s*aztec|koi\\s*gate)", "risk": "high" },
+      { "id": "prov-others", "name": "Other Providers", "pattern": "(habanero|spadegaming|joker123|joker\\s*gaming|microgaming|playtech|cq9|flow\\s*gaming|yggdrasil|rtg\\s*slots|ka\\s*gaming|play\\s*n\\s*go|slot88|slot777|slot138|slot123|idn\\s*slot|idn\\s*play|betsoft|toptrend|simpleplay|funky\\s*games|evo\\s*play|netent|red\\s*tiger|nolimit\\s*city|big\\s*time\\s*gaming|mancala|ea\\s*gaming|ais\\s*gaming)", "risk": "high" },
+      
+      { "id": "slang-char", "name": "Game Characters Slang", "pattern": "(kakek\\s*zeus|petir\\s*merah|bola\\s*petir|incess|cucu\\s*kakek|tante|fa\\s*cai\\s*shen|nine\\s*tails|mystic\\s*fortune|hot\\s*hot\\s*fruit)", "risk": "medium" },
+      
+      { "id": "engine-backend", "name": "Gambling Engines", "pattern": "(nexus\\s*engine|nexus\\s*slot|mpo\\s*play|mpo\\s*slot|infini88|infini|pay4d|hkb\\s*gaming|pkv\\s*games|idn\\s*live|white\\s*label|seamless\\s*wallet)", "risk": "medium" },
+      
+      { "id": "trans-method", "name": "Deposit Methods", "pattern": "(d[e3]p[o0]|deposit|w[\\-\\/]?d|w1thdraw|transfer)\\s*(pulsa|dana|ovo|gopay|linkaja|qris|shopeepay|receh|tanpa\\s*potongan|e\\-wallet)", "risk": "high" },
+      { "id": "trans-promo", "name": "Promo Terms", "pattern": "(modal\\s*receh|bonus\\s*new\\s*member|garansi\\s*kekalahan|wd\\s*berapapun|proses\\s*depo|gajian\\s*tiap\\s*hari)", "risk": "high" },
+      
+      { "id": "niche-all", "name": "Togel/Bola/Card", "pattern": "(togel|toto|hk|sgp|sdy|macau|cambodia|server\\s*thailand|server\\s*kamboja|server\\s*myanmar|sbobet|ibcbet|nova88|cmd368|parlay|mix\\s*parlay|bola88|tangkas|poker|domino|qiu\\s*qiu|ceme|capsa)", "risk": "high" },
+      { "id": "account-type", "name": "Account Types", "pattern": "(akun\\s*pro|akun\\s*vip|akun\\s*master|link\\s*alternatif|daftar|register|login)", "risk": "medium" },
+      
+      { "id": "spam-phrases", "name": "Clickbait Phrases", "pattern": "(info\\s*situs|situs\\s*mana\\s*bang|bagi\\s*link|solusi\\s*lunas\\s*hutang|biar\\s*dapur\\s*ngebul|jajan\\s*awet|situs\\s*onlen|link\\s*ada\\s*di\\s*bio|cek\\s*profil|mampir\\s*gan|salam\\s*jp|artikel\\s*yang\\s*sangat\\s*bermanfaat|izin\\s*nyimak|numpang\\s*lapak)", "risk": "medium" },
+      
+      { "id": "spam-leetspeak", "name": "Extreme Leetspeak", "pattern": "(s[\\-\\.\\s]*l[\\-\\.\\s]*o[\\-\\.\\s]*t|s\\.l\\.o\\.t|sl@t|\\$lot|g[\\-\\.\\s]*a[\\-\\.\\s]*c[\\-\\.\\s]*o[\\-\\.\\s]*r|g@cor|l1nk|4lternatif|z3us|0lympus)", "risk": "high" },
+      { "id": "tech-inject", "name": "Hidden Injection", "pattern": "(<div[^>]*style=[\"']display:none[\"']|position:absolute;\\s*left:-9999px)", "risk": "critical" }
+    ],
+    "vuln_files": [
+      "wp-config.php.bak", "wp-config.old", "wp-config.txt", "wp-config.save", "wp-conflg.php", "wp-conf.php",
+      ".env", ".git/config", ".bash_history", ".user.ini", ".htaccess.php", ".ico.php",
+      "db.sql", "database.sql", "backup.sql", "dump.sql", "users.sql", "file.sql",
+      "adminer.php", "bigdump.php", "pma.php", "test.php", "info.php", "phpinfo.php",
+      "searchreplacedb2.php", "upload.php", "mailer.php", "mini.php", "up.php", "bypass.php",
+      "wso.php", "wso2.php", "indoxploit.php", "alpet.php", "shell.php", "c99.php", "r57.php",
+      "b374k.php", "priv8.php", "root.php", "alfa.php", "xattacker.php", "symlink.php",
+      "wp-log.php", "wp-admin-ajax.php", "license.txt.php", "images.php", "content.php",
+      "radio.php", "router.php", "common.php", "about.php", "lock.php",
+      "google.html", "bing.html", "yahoo.html",
+      "error_log", "access_log"
     ]
+  }
 }
